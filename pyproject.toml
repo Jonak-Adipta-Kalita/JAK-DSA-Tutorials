@@ -1,6 +1,0 @@
-[project]
-name = "jak-dsa-tutorials"
-version = "0.1.0"
-description = "me learning data structures & algorithm"
-requires-python = ">=3.14"
-dependencies = []
