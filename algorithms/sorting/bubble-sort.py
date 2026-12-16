@@ -1,4 +1,4 @@
-a = [54, 23, 32, 45, 8, 4, 54]
+a = [54, 23, 32, 45, 8, 4, 54, 5]
 
 for i in range(len(a)):
     to_swap = False
@@ -9,3 +9,4 @@ for i in range(len(a)):
         print(a)
     if not to_swap:
         break
+    print()
