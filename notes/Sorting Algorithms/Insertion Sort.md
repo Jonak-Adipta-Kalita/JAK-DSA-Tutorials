@@ -21,7 +21,7 @@ function insertion_sort(list):
     return list
 ```
 
-- On each iteration of the outer loop, the first `i + 1` Elements are sorted among themselves, but they are not necessarily at their final positions yet (unlike Bubble and Selection Sort)
+- On each iteration of the outer loop, the first `i + 1` Elements are sorted among themselves, but they are not necessarily at their final positions yet (unlike [[Bubble Sort]] and [[Selection Sort]])
 - Shifts values instead of swapping, so fewer writes than doing a full swap each time
 
 ## Example

@@ -31,16 +31,20 @@
 ## The Common Runtime Complexities
 - Grows faster with `n` increase in size, in increasing order below
 
-- **Constant**: $\mathcal{O}(n)$
-- **Log-Logarithmic**: $\mathcal{O}(\log \log n)$
-- **Logarithmic**: $\mathcal{O}(\log n)$
-- **Square Root**: $\mathcal{O}(\sqrt{ n})$
-- **Linear**: $\mathcal{O}(n)$
-- **Linear-Logarithmic**: $\mathcal{O}(n \log n)$
-- **Quadratic**: $\mathcal{O}(n^2)$
-- **Cubic**: $\mathcal{O}(n^3)$
-- **Exponential**: $\mathcal{O}(a^n)$
-- **Factorial**: $\mathcal{O}(n!)$
-- $\mathcal{O}(n^n)$
+- Polynomial Time (P):
+    - **Constant**: $\mathcal{O}(n)$
+    - **Log-Logarithmic**: $\mathcal{O}(\log \log n)$
+    - **Logarithmic**: $\mathcal{O}(\log n)$
+    - **Square Root**: $\mathcal{O}(\sqrt{ n})$
+    - **Linear**: $\mathcal{O}(n)$
+    - **Linearithmic**: $\mathcal{O}(n \log n)$
+- Exponential Time:
+    - **Quadratic**: $\mathcal{O}(n^2)$
+    - **Cubic**: $\mathcal{O}(n^3)$
+    - **Exponential**: $\mathcal{O}(a^n)$
+    - **Factorial**: $\mathcal{O}(n!)$
+    - $\mathcal{O}(n^n)$
 
 - Look at the Graphs for a better idea
+
+- Polynomial Time Algorithms are much better than Exponential Time in terms of efficiency (unless you want them used in Cryptography or Encryption)
