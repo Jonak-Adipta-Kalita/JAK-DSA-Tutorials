@@ -11,7 +11,7 @@
 
 - Study of Cases
     - **Best Case**: The fewest steps over all inputs of size n
-    - **Worst Case**: The most steps over all inputs of size n (generally reffered)
+    - **Worst Case**: The most steps over all inputs of size n (generally referred)
 
     - **Average Case**: The expected number of steps, given an assumption about how likely each input is
 

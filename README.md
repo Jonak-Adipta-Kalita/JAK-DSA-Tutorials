@@ -2,8 +2,11 @@
 
 time to... do this ;-; i wonder if harshit remembers ;-;
 
-markdown files for notes and .py files for implementations ;-; I don't feel like using jupyter lab for some reason
+markdown (obsidian) for notes & pseudocode and, the languages to implement: C++, Java, Python, Go
 
+## Resources
+- Primary: https://www.youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz
+<br />
 - https://www.youtube.com/watch?v=jQqQpPMYPXs
 - https://www.youtube.com/watch?v=vBY_q7zw3qo
 - https://www.youtube.com/watch?v=DMeD8trbj6A
