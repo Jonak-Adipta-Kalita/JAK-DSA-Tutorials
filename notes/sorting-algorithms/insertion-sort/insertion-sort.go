@@ -11,7 +11,7 @@ func main() {
 
 		for j >= 0 && a[j] > key {
 			a[j+1] = a[j]
-			j -= 1
+			j--
 		}
 
 		a[j+1] = key
