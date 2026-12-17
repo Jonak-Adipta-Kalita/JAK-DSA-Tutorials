@@ -8,11 +8,9 @@ for (let i = 0; i < a.length; i++) {
             [a[j], a[j + 1]] = [a[j + 1], a[j]];
             toSwap = true;
         }
-
-        console.log(a);
     }
 
     if (!toSwap) break;
-
-    console.log();
 }
+
+console.log("sorted", a);

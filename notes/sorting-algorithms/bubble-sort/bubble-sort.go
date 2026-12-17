@@ -1,11 +1,9 @@
-//go:build ignore
-
 package main
 
 import "fmt"
 
 func main() {
-	a := []int{54, 23, 32, 45, 8, 4, 54, 5}
+	a := []uint{54, 23, 32, 45, 8, 4, 54, 5}
 
 	for i := range a {
 		to_swap := false
@@ -17,13 +15,12 @@ func main() {
 				to_swap = true
 			}
 
-			fmt.Println(a)
 		}
 
 		if !to_swap {
 			break
 		}
-
-		fmt.Println()
 	}
+
+	fmt.Println("sorted", a)
 }
