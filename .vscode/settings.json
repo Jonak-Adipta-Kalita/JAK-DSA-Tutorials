@@ -1,0 +1,12 @@
+{
+    "js/ts.experimental.useTsgo": false,
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.executorMap": {
+        "go": "cd $dir && go run $fileName",
+        "python": "cd $dir && python $fileName",
+        "java": "cd $dir && java $fileName",
+        "cpp": "cd $dir && g++ $fileName -o /tmp/$fileNameWithoutExt && /tmp/$fileNameWithoutExt",
+        "typescript": "cd $dir && node $fileName"
+    }
+}
