@@ -1,5 +1,6 @@
 {
     "js/ts.experimental.useTsgo": false,
+    "prettier.requireConfig": false,
     "code-runner.runInTerminal": true,
     "code-runner.saveFileBeforeRun": true,
     "code-runner.executorMap": {
