@@ -1,0 +1,8 @@
+n <- input integer
+
+for i = 0 -> n {
+    for j = 0 -> n {
+        print('*')
+    }
+    print('\n')
+}
