@@ -58,6 +58,8 @@
         "scope": "go",
         "prefix": "boiler",
         "body": [
+            "//go:build ignore",
+            "",
             "package main",
             "",
             "import \"fmt\"",
