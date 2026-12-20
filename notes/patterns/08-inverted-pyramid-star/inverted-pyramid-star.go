@@ -2,12 +2,20 @@
 
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"strings"
+)
 
 func main() {
 	var n int
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	// TODO
+	for i := 0; i < n; i++ {
+		stars := strings.Repeat("*", 2*(n-i)-1)
+		spaces := strings.Repeat(" ", i+1)
+
+		fmt.Println(spaces, stars, spaces)
+	}
 }
