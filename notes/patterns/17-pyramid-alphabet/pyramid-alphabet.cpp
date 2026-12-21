@@ -23,7 +23,7 @@ int main()
 		for (int j = 0; j < 2 * i + 1; j++)
 		{
 			cout << ch;
-			if (j <= breakpoint)
+			if (j < breakpoint)
 				ch++;
 			else
 				ch--;

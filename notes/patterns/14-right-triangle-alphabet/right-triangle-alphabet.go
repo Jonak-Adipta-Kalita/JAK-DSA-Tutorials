@@ -9,5 +9,10 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	// TODO
+	for i := 0; i < n; i++ {
+		for ch := 'A'; ch <= 'A'+rune(i); ch++ {
+			fmt.Print(string(ch))
+		}
+		fmt.Println()
+	}
 }

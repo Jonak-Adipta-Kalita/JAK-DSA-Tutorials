@@ -2,7 +2,7 @@ def main():
     n = int(input(">> "))
 
     for i in range(n):
-        stars = "*" * (2*(n - i) - 1)
+        stars = "*" * (2 * (n - i) - 1)
         spaces = " " * (i + 1)
 
         print(spaces, stars, spaces)

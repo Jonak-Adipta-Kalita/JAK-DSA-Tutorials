@@ -1,18 +1,20 @@
 #include <iostream>
 using namespace std;
 
-int main() {
-  int n;
-  cout << ">> ";
-  cin >> n;
+int main()
+{
+	int n;
+	cout << ">> ";
+	cin >> n;
 
-  for (int i = 0; i < n; i++) {
-    for (char ch = 'A'; ch <= 'A' + i; ch++) {
-      cout << ch << " ";
-    }
+	for (int i = 0; i < n; i++)
+	{
+		for (char ch = 'A'; ch <= 'A' + i; ch++)
+		{
+			cout << ch;
+		}
+		cout << endl;
+	}
 
-    cout << endl;
-  }
-
-  return 0;
+	return 0;
 }

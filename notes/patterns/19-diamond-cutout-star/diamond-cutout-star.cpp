@@ -11,9 +11,34 @@ int main()
 	{
 		string stars, spaces;
 
-		// for (int j = 0;)
+		for (int j = 0; j < n - i; j++)
+		{
+			stars += '*';
+		}
 
-		cout << stars << spaces << stars;
+		for (int j = 0; j < 2 * i; j++)
+		{
+			spaces += ' ';
+		}
+
+		cout << stars << spaces << stars << endl;
+	}
+
+	for (int i = 0; i < n; i++)
+	{
+		string stars, spaces;
+
+		for (int j = 0; j < i + 1; j++)
+		{
+			stars += '*';
+		}
+
+		for (int j = 0; j < 2 * (n - i - 1); j++)
+		{
+			spaces += ' ';
+		}
+
+		cout << stars << spaces << stars << endl;
 	}
 
 	return 0;

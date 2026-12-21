@@ -1,8 +1,8 @@
 def main():
-	n = int(input(">> "))
+    n = int(input(">> "))
 
-	# TODO
+    # TODO
 
 
 if __name__ == "__main__":
-	main()
+    main()
