@@ -1,10 +1,33 @@
 #include <iostream>
 using namespace std;
 
-int gcd(int a, int b)
+int gcd_BruteForce(int a, int b)
 {
-	// TODO
-	return 0;
+	for (int i = min(a, b); i > 1; i--)
+	{
+		if (a % i == 0 && b % i == 0)
+		{
+			return i;
+		}
+	}
+
+	return 1;
+}
+
+int gcd_Euclidean(int a, int b)
+{
+	while (a > 0 && b > 0)
+	{
+		if (a > b)
+			a = a % b;
+		else
+			b = b % a;
+	}
+
+	if (a == 0)
+		return b;
+	else
+		return a;
 }
 
 int main()
@@ -13,7 +36,8 @@ int main()
 	cout << ">> ";
 	cin >> a >> b;
 
-	cout << gcd(a, b) << endl;
+	cout << gcd_BruteForce(a, b) << endl;
+	cout << gcd_Euclidean(a, b) << endl;
 
 	return 0;
 }
