@@ -5,8 +5,13 @@ package main
 import "fmt"
 
 func sum_array(a []int) int {
-	// TODO
-	return 0
+	sum := 0
+
+	for _, v := range a {
+		sum += v
+	}
+
+	return sum
 }
 
 func main() {

@@ -1,11 +1,41 @@
-#include <iostream>
-#include <vector>
+#include <bits/stdc++.h>
 using namespace std;
 
-vector<int> divisors(int n)
+vector<int> divisors_withBruteForce(int n)
 {
-	// TODO
-	return {};
+	vector<int> divisors;
+
+	for (int i = 1; i <= n; i++)
+	{
+		if (n % i == 0)
+		{
+			divisors.emplace_back(i);
+		}
+	}
+
+	return divisors;
+}
+
+vector<int> divisors_withSqrt(int n)
+{
+	vector<int> divisors;
+
+	for (int i = 1; i <= sqrt(n); i++)
+	{
+		if (n % i == 0)
+		{
+			divisors.emplace_back(i);
+
+			if ((n / i) != i)
+			{
+				divisors.emplace_back(n / i);
+			}
+		}
+	}
+
+	sort(divisors.begin(), divisors.end());
+
+	return divisors;
 }
 
 int main()
@@ -14,7 +44,13 @@ int main()
 	cout << ">> ";
 	cin >> n;
 
-	for (int num : divisors(n))
+	for (int num : divisors_withBruteForce(n))
+	{
+		cout << num << " ";
+	}
+	cout << endl;
+
+	for (int num : divisors_withSqrt(n))
 	{
 		cout << num << " ";
 	}

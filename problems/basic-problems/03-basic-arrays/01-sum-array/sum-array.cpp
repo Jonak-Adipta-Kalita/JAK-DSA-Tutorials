@@ -4,8 +4,14 @@ using namespace std;
 
 int sum_array(vector<int> &a)
 {
-	// TODO
-	return 0;
+	int sum = 0;
+
+	for (int &num : a)
+	{
+		sum += num;
+	}
+
+	return sum;
 }
 
 int main()

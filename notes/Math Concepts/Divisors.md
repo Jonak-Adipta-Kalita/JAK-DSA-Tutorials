@@ -28,7 +28,7 @@ $$
 function countDivisors(N):
     count = 0
     i = 1
-    while i <= floor(N / i):      // same as i*i <= N, without overflow
+    while i <= floor(N / i):      // i <= sqrt(N)
         if N % i == 0:
             count = count + 1
             if i != N / i:        // don't count the square root twice
@@ -38,6 +38,40 @@ function countDivisors(N):
 ```
 - **Time**: $O(\sqrt{N})$
 - **\*** Only **Perfect Squares** have an *odd* number of Divisors
+
+## The Loop Condition
+- `i <= floor(N / i)` means **"keep going while** $i \leq \sqrt{N}$**"**
+$$
+\begin{gathered}
+i \leq \sqrt{N} \iff i \cdot i \leq N \iff i \leq \frac{N}{i} \\ \\
+\text{Since } i \text{ is a whole number:} \quad \boxed{i \leq \left\lfloor \frac{N}{i} \right\rfloor}
+\end{gathered}
+$$
+- **Dry Run** ($N=36$):
+
+| $i$ | `floor(N/i)` | Continue? |
+|---|---|---|
+| 1 | 36 | Yes |
+| 5 | 7 | Yes |
+| 6 | 6 | Yes ($\sqrt{36}$) |
+| 7 | 5 | **No** |
+
+- **Why not** `i * i <= N`? Same meaning, but `i * i` can *overflow* near the limit of the type, `N / i` can't
+- In C++, `N / i` on positive integers *already* rounds down
+
+## Listing in Sorted Order
+```
+function divisors(N):
+    small = [], large = []
+    i = 1
+    while i <= floor(N / i):      // i <= sqrt(N)
+        if N % i == 0:
+            small.append(i)
+            if i != N / i:
+                large.append(N / i)
+        i = i + 1
+    return small + reverse(large)
+```
 
 ## Compare
 | $N$       | Brute Force                | Square Root  |

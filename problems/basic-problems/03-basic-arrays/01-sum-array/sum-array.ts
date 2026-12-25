@@ -1,6 +1,11 @@
 const sum_array = (a: number[]): number => {
-	// TODO
-	return 0;
+    let sum = 0;
+
+    for (const i of a) {
+        sum += i;
+    }
+
+    return sum;
 };
 
 const a: number[] = [1, 2, 2, 3, 3, 3];
