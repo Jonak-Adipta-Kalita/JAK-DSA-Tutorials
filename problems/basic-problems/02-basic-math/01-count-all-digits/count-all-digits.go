@@ -2,11 +2,20 @@
 
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"math"
+)
 
 func count_all_digits(n int) int {
-	// TODO
-	return 0
+	counter := 0
+
+	for n > 0 {
+		n = int(math.Floor(float64(n / 10)))
+		counter++
+	}
+
+	return counter
 }
 
 func main() {

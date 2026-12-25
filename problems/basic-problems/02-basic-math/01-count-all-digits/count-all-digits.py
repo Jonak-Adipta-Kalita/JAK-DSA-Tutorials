@@ -1,6 +1,11 @@
 def count_all_digits(n):
-    # TODO
-    return 0
+    counter = 0
+
+    while n > 0:
+        n //= 10
+        counter += 1
+
+    return counter
 
 
 def main():

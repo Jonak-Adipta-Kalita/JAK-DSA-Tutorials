@@ -1,10 +1,25 @@
 #include <iostream>
+#include <stdlib.h>
 using namespace std;
 
 int count_all_digits(int n)
 {
-	// TODO
-	return 0;
+	long long num = llabs((long long)n);
+
+	if (num == 0)
+	{
+		return 1;
+	}
+
+	int counter = 0;
+
+	while (num > 0)
+	{
+		counter++;
+		num = num / 10;
+	}
+
+	return counter;
 }
 
 int main()
