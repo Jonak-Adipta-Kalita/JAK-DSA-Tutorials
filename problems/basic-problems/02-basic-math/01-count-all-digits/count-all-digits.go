@@ -2,16 +2,21 @@
 
 package main
 
-import (
-	"fmt"
-	"math"
-)
+import "fmt"
 
 func count_all_digits(n int) int {
+	if n == 0 {
+		return 1
+	}
+
+	if n < 0 {
+		n = -n
+	}
+
 	counter := 0
 
 	for n > 0 {
-		n = int(math.Floor(float64(n / 10)))
+		n /= 10
 		counter++
 	}
 

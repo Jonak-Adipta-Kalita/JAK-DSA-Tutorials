@@ -1,10 +1,41 @@
 #include <iostream>
 using namespace std;
 
-bool is_armstrong(int n)
+bool isArmstrong(int n)
 {
-	// TODO
-	return false;
+	if (n < 0)
+		return false;
+	if (n == 0)
+		return true;
+
+	int original = n;
+	int temp = n;
+	int digits = 0;
+
+	while (temp > 0)
+	{
+		digits++;
+		temp /= 10;
+	}
+
+	temp = n;
+	long long sum = 0;
+
+	while (temp > 0)
+	{
+		int digit = temp % 10;
+		long long powerValue = 1;
+
+		for (int i = 0; i < digits; i++)
+		{
+			powerValue *= digit;
+		}
+
+		sum += powerValue;
+		temp /= 10;
+	}
+
+	return sum == original;
 }
 
 int main()
@@ -13,7 +44,7 @@ int main()
 	cout << ">> ";
 	cin >> n;
 
-	cout << boolalpha << is_armstrong(n) << endl;
+	cout << boolalpha << isArmstrong(n) << endl;
 
 	return 0;
 }

@@ -2,11 +2,19 @@
 
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"math/big"
+)
 
-func factorial(n int) int {
-	// TODO
-	return 0
+func factorial(n int) *big.Int {
+	val := big.NewInt(1)
+
+	for i := 2; i <= n; i++ {
+		val.Mul(val, big.NewInt(int64(i)))
+	}
+
+	return val
 }
 
 func main() {

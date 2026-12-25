@@ -1,6 +1,10 @@
 def factorial(n):
-    # TODO
-    return 0
+    val = 1
+
+    for i in range(2, n + 1):
+        val *= i
+
+    return val
 
 
 def main():

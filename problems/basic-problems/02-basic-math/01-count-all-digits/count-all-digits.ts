@@ -1,4 +1,10 @@
 const count_all_digits = (n: number): number => {
+    n = Math.abs(n);
+
+    if (n === 0) {
+        return 1;
+    }
+
     let counter = 0;
 
     while (n > 0) {
