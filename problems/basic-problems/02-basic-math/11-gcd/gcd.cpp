@@ -1,8 +1,17 @@
 #include <iostream>
+#include <cstdlib>
 using namespace std;
 
 int gcd_BruteForce(int a, int b)
 {
+	a = abs(a);
+	b = abs(b);
+
+	if (a == 0)
+		return b;
+	if (b == 0)
+		return a;
+
 	for (int i = min(a, b); i > 1; i--)
 	{
 		if (a % i == 0 && b % i == 0)
@@ -16,6 +25,9 @@ int gcd_BruteForce(int a, int b)
 
 int gcd_Euclidean(int a, int b)
 {
+	a = abs(a);
+	b = abs(b);
+
 	while (a > 0 && b > 0)
 	{
 		if (a > b)

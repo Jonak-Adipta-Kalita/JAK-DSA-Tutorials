@@ -1,23 +1,29 @@
 #include <iostream>
+#include <cstdlib>
 using namespace std;
 
 long long lcm(int a, int b)
 {
-	int mul = a * b;
-	int gcd = 1;
+	if (a == 0 || b == 0)
+		return 0;
 
-	while (a > 0 && b > 0)
+	long long x = abs((long long)a);
+	long long y = abs((long long)b);
+	long long mul = x * y;
+	long long gcd = 1;
+
+	while (x > 0 && y > 0)
 	{
-		if (a > b)
-			a %= b;
+		if (x > y)
+			x = x % y;
 		else
-			b %= a;
+			y = y % x;
 	}
 
-	if (a == 0)
-		gcd = b;
+	if (x == 0)
+		gcd = y;
 	else
-		gcd = a;
+		gcd = x;
 
 	return mul / gcd;
 }

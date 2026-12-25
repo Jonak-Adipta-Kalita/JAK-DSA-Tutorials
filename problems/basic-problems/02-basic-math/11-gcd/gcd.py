@@ -1,6 +1,13 @@
 def gcd(a, b):
-    # TODO
-    return 0
+    a, b = abs(a), abs(b)
+
+    while a > 0 and b > 0:
+        if a > b:
+            a %= b
+        else:
+            b %= a
+
+    return b if a == 0 else a
 
 
 def main():
