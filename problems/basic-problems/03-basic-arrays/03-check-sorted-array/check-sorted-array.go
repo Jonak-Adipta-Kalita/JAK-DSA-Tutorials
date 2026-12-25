@@ -5,8 +5,13 @@ package main
 import "fmt"
 
 func is_sorted(a []int) bool {
-	// TODO
-	return false
+	for i := 0; i < len(a)-1; i++ {
+		if a[i] > a[i+1] {
+			return false
+		}
+	}
+
+	return true
 }
 
 func main() {

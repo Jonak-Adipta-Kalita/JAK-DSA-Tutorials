@@ -5,8 +5,15 @@ package main
 import "fmt"
 
 func count_odd(a []int) int {
-	// TODO
-	return 0
+	count := 0
+
+	for _, num := range a {
+		if num%2 != 0 {
+			count++
+		}
+	}
+
+	return count
 }
 
 func main() {

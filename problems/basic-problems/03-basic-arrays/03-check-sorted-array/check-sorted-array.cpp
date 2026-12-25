@@ -4,8 +4,15 @@ using namespace std;
 
 bool is_sorted(vector<int> &a)
 {
-	// TODO
-	return false;
+	for (int i = 0; i + 1 < a.size(); i++)
+	{
+		if (a[i] > a[i + 1])
+		{
+			return false;
+		}
+	}
+
+	return true;
 }
 
 int main()

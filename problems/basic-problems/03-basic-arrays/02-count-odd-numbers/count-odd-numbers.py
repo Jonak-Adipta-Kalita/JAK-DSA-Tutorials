@@ -1,6 +1,11 @@
 def count_odd(a):
-    # TODO
-    return 0
+    count = 0
+
+    for num in a:
+        if num % 2 != 0:
+            count += 1
+
+    return count
 
 
 def main():

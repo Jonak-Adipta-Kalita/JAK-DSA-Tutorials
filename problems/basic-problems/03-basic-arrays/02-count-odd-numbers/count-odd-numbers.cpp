@@ -4,8 +4,17 @@ using namespace std;
 
 int count_odd(vector<int> &a)
 {
-	// TODO
-	return 0;
+	int count = 0;
+
+	for (int num : a)
+	{
+		if (num % 2 != 0)
+		{
+			count++;
+		}
+	}
+
+	return count;
 }
 
 int main()
