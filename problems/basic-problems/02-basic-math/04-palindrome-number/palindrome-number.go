@@ -5,8 +5,19 @@ package main
 import "fmt"
 
 func is_palindrome(n int) bool {
-	// TODO
-	return false
+	if n < 0 {
+		return false
+	}
+
+	original := n
+	revNum := 0
+
+	for n > 0 {
+		revNum = revNum*10 + n%10
+		n /= 10
+	}
+
+	return revNum == original
 }
 
 func main() {

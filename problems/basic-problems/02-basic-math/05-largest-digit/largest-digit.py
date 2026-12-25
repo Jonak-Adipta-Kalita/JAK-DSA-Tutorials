@@ -1,6 +1,12 @@
 def largest_digit(n):
-    # TODO
-    return 0
+    n = abs(n)
+    largest = 0
+
+    while n > 0:
+        largest = max(largest, n % 10)
+        n //= 10
+
+    return largest
 
 
 def main():
