@@ -1,3 +1,6 @@
+# I am only gonna implement the Sieve of Eratosthenes, no reason in implementing the divisor b.s. ;-;
+
+
 def count_primes(n):
     # TODO
     return 0
