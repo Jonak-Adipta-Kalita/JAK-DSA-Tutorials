@@ -1,4 +1,4 @@
-const reverse_number = (n: number): number => {
+const reverseNumber = (n: number): number => {
 	let num = Math.abs(n);
 	let revNum = 0;
 
@@ -12,6 +12,6 @@ const reverse_number = (n: number): number => {
 
 const n: number = 5;
 
-console.log(reverse_number(n));
+console.log(reverseNumber(n));
 
 export {};

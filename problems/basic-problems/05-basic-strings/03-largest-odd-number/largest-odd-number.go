@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func largest_odd_number(s string) string {
+func largestOddNumber(s string) string {
 	// TODO
 	return ""
 }
@@ -14,5 +14,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&s)
 
-	fmt.Println(largest_odd_number(s))
+	fmt.Println(largestOddNumber(s))
 }

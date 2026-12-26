@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func reverse_array_WithNewArray(a *[]int) {
+func reverseArrayWithNewArray(a *[]int) {
 	if len(*a) <= 0 {
 		return
 	}
@@ -18,7 +18,7 @@ func reverse_array_WithNewArray(a *[]int) {
 	*a = reversed
 }
 
-func reverse_array_InPlace(a *[]int) {
+func reverseArrayInPlace(a *[]int) {
 	for i := 0; i < int(len(*a)/2); i++ {
 		j := len(*a) - 1 - i
 
@@ -39,9 +39,9 @@ func main() {
 		fmt.Scan(&a[i])
 	}
 
-	reverse_array_WithNewArray(&a)
+	reverseArrayWithNewArray(&a)
 	fmt.Println(a)
 
-	reverse_array_InPlace(&a)
+	reverseArrayInPlace(&a)
 	fmt.Println(a)
 }

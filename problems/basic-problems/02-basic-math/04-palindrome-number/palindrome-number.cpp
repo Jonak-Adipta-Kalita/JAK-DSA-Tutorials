@@ -9,16 +9,16 @@ bool is_palindrome(int n)
 	}
 
 	int temp = n;
-	long long revNum = 0;
+	long long rev_num = 0;
 
 	while (n > 0)
 	{
 		int digit = n % 10;
 		n = n / 10;
-		revNum = (revNum * 10) + digit;
+		rev_num = (rev_num * 10) + digit;
 	}
 
-	return revNum == temp;
+	return rev_num == temp;
 }
 
 int main()

@@ -2,13 +2,13 @@
 #include <vector>
 using namespace std;
 
-int sum_array(vector<int> &a, int lastIndex)
+int sum_array(vector<int> &a, int last_index)
 {
-	if (lastIndex < 0)
+	if (last_index < 0)
 		return 0;
 
-	return a[lastIndex] +
-		   sum_array(a, lastIndex - 1);
+	return a[last_index] +
+		   sum_array(a, last_index - 1);
 }
 
 int main()

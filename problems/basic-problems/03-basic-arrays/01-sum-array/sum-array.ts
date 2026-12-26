@@ -1,4 +1,4 @@
-const sum_array = (a: number[]): number => {
+const sumArray = (a: number[]): number => {
     let sum = 0;
 
     for (const i of a) {
@@ -10,6 +10,6 @@ const sum_array = (a: number[]): number => {
 
 const a: number[] = [1, 2, 2, 3, 3, 3];
 
-console.log(sum_array(a));
+console.log(sumArray(a));
 
 export {};

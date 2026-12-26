@@ -1,4 +1,4 @@
-const is_palindrome = (n: number): boolean => {
+const isPalindrome = (n: number): boolean => {
 	if (n < 0) {
 		return false;
 	}
@@ -16,6 +16,6 @@ const is_palindrome = (n: number): boolean => {
 
 const n: number = 5;
 
-console.log(is_palindrome(n));
+console.log(isPalindrome(n));
 
 export {};

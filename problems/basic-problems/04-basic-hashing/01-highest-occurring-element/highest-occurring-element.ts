@@ -1,10 +1,10 @@
-const highest_occurring = (a: number[]): number => {
+const highestOccurring = (a: number[]): number => {
 	// TODO
 	return 0;
 };
 
 const a: number[] = [1, 2, 2, 3, 3, 3];
 
-console.log(highest_occurring(a));
+console.log(highestOccurring(a));
 
 export {};

@@ -1,4 +1,4 @@
-const divisors_withBruteForce = (n: number): number[] => {
+const divisorsWithBruteForce = (n: number): number[] => {
     const divisors: number[] = [];
 
     for (let i = 1; i <= n; i++) {
@@ -10,7 +10,7 @@ const divisors_withBruteForce = (n: number): number[] => {
     return divisors;
 };
 
-const divisors_withSqrt = (n: number): number[] => {
+const divisorsWithSqrt = (n: number): number[] => {
     const divisors: number[] = [];
 
     for (let i = 1; i <= Math.sqrt(n); i++) {
@@ -29,7 +29,7 @@ const divisors_withSqrt = (n: number): number[] => {
 
 const n: number = 36;
 
-console.log(divisors_withBruteForce(n));
-console.log(divisors_withSqrt(n));
+console.log(divisorsWithBruteForce(n));
+console.log(divisorsWithSqrt(n));
 
 export {};

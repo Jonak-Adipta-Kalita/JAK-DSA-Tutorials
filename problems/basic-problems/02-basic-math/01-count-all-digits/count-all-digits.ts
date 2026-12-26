@@ -1,4 +1,4 @@
-const count_all_digits = (n: number): number => {
+const countAllDigits = (n: number): number => {
     n = Math.abs(n);
 
     if (n === 0) {
@@ -17,6 +17,6 @@ const count_all_digits = (n: number): number => {
 
 const n: number = 5235462;
 
-console.log(count_all_digits(n));
+console.log(countAllDigits(n));
 
 export {};

@@ -4,14 +4,14 @@ package main
 
 import "fmt"
 
-func reverse_array(a []int) []int {
+func reverseArray(a []int) []int {
 	if len(a) <= 1 {
 		return a
 	}
 
 	last := len(a) - 1
 	a[0], a[last] = a[last], a[0]
-	reverse_array(a[1:last])
+	reverseArray(a[1:last])
 
 	return a
 }
@@ -27,5 +27,5 @@ func main() {
 		fmt.Scan(&a[i])
 	}
 
-	fmt.Println(reverse_array(a))
+	fmt.Println(reverseArray(a))
 }

@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func is_armstrong(n int) bool {
+func isArmstrong(n int) bool {
 	if n < 0 {
 		return false
 	}
@@ -31,5 +31,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(is_armstrong(n))
+	fmt.Println(isArmstrong(n))
 }

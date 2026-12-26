@@ -4,13 +4,13 @@ package main
 
 import "fmt"
 
-func sum_array(a []int) int {
+func sumArray(a []int) int {
 	if len(a) == 0 {
 		return 0
 	}
 
 	last := len(a) - 1
-	return a[last] + sum_array(a[:last])
+	return a[last] + sumArray(a[:last])
 }
 
 func main() {
@@ -24,5 +24,5 @@ func main() {
 		fmt.Scan(&a[i])
 	}
 
-	fmt.Println(sum_array(a))
+	fmt.Println(sumArray(a))
 }

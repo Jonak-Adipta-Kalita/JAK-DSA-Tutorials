@@ -1,10 +1,10 @@
-const longest_common_prefix = (words: string[]): string => {
+const longestCommonPrefix = (words: string[]): string => {
 	// TODO
 	return "";
 };
 
 const words: string[] = ["flower", "flow", "flight"];
 
-console.log(longest_common_prefix(words));
+console.log(longestCommonPrefix(words));
 
 export {};

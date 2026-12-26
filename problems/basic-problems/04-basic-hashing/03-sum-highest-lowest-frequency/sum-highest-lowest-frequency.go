@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func sum_highest_lowest_frequency(a []int) int {
+func sumHighestLowestFrequency(a []int) int {
 	// TODO
 	return 0
 }
@@ -20,5 +20,5 @@ func main() {
 		fmt.Scan(&a[i])
 	}
 
-	fmt.Println(sum_highest_lowest_frequency(a))
+	fmt.Println(sumHighestLowestFrequency(a))
 }

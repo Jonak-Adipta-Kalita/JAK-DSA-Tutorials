@@ -1,4 +1,4 @@
-const is_perfect = (n: number): boolean => {
+const isPerfect = (n: number): boolean => {
 	if (n < 2) return false;
 
 	let sum = 1;
@@ -18,6 +18,6 @@ const is_perfect = (n: number): boolean => {
 
 const n: number = 5;
 
-console.log(is_perfect(n));
+console.log(isPerfect(n));
 
 export {};

@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func is_palindrome(n int) bool {
+func isPalindrome(n int) bool {
 	if n < 0 {
 		return false
 	}
@@ -25,5 +25,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(is_palindrome(n))
+	fmt.Println(isPalindrome(n))
 }

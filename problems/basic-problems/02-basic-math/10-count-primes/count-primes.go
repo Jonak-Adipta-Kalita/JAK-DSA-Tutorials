@@ -9,7 +9,7 @@ import (
 
 // I am only gonna implement the Sieve of Eratosthenes, no reason in implementing the divisor b.s. ;-;
 
-func count_primes(n int) []int {
+func countPrimes(n int) []int {
 	primes := []int{}
 
 	if n < 2 {
@@ -45,5 +45,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(count_primes(n))
+	fmt.Println(countPrimes(n))
 }

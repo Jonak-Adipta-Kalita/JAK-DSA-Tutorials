@@ -3,25 +3,25 @@ using namespace std;
 
 long long reverse_number(int n)
 {
-	bool isNegative = (n < 0);
+	bool is_negative = (n < 0);
 
 	long long num = llabs((long long)n);
 
-	long long revNum = 0;
+	long long rev_num = 0;
 
 	while (num > 0)
 	{
 		int digit = num % 10;
 		num = num / 10;
-		revNum = (revNum * 10) + digit;
+		rev_num = (rev_num * 10) + digit;
 	}
 
-	if (isNegative)
+	if (is_negative)
 	{
-		return -revNum;
+		return -rev_num;
 	}
 
-	return revNum;
+	return rev_num;
 }
 
 int main()

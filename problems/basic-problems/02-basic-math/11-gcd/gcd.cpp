@@ -2,7 +2,7 @@
 #include <cstdlib>
 using namespace std;
 
-int gcd_BruteForce(int a, int b)
+int gcd_brute_force(int a, int b)
 {
 	a = abs(a);
 	b = abs(b);
@@ -23,7 +23,7 @@ int gcd_BruteForce(int a, int b)
 	return 1;
 }
 
-int gcd_Euclidean(int a, int b)
+int gcd_euclidean(int a, int b)
 {
 	a = abs(a);
 	b = abs(b);
@@ -48,8 +48,8 @@ int main()
 	cout << ">> ";
 	cin >> a >> b;
 
-	cout << gcd_BruteForce(a, b) << endl;
-	cout << gcd_Euclidean(a, b) << endl;
+	cout << gcd_brute_force(a, b) << endl;
+	cout << gcd_euclidean(a, b) << endl;
 
 	return 0;
 }

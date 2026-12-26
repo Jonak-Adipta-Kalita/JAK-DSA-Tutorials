@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func is_sorted(a []int) bool {
+func isSorted(a []int) bool {
 	for i := 0; i < len(a)-1; i++ {
 		if a[i] > a[i+1] {
 			return false
@@ -25,5 +25,5 @@ func main() {
 		fmt.Scan(&a[i])
 	}
 
-	fmt.Println(is_sorted(a))
+	fmt.Println(isSorted(a))
 }

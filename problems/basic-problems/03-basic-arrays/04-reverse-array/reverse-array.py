@@ -1,4 +1,4 @@
-def reverse_array_WithNewArray(a):
+def reverse_array_with_new_array(a):
     if len(a) <= 0:
         return
 
@@ -10,7 +10,7 @@ def reverse_array_WithNewArray(a):
     a[:] = reversed
 
 
-def reverse_array_InPlace(a):
+def reverse_array_in_place(a):
     for i in range(0, len(a) // 2):
         j = len(a) - 1 - i
         a[i], a[j] = a[j], a[i]
@@ -19,10 +19,10 @@ def reverse_array_InPlace(a):
 def main():
     a = list(map(int, input(">> ").split()))
 
-    reverse_array_WithNewArray(a)
+    reverse_array_with_new_array(a)
     print(a)
 
-    reverse_array_InPlace(a)
+    reverse_array_in_place(a)
     print(a)
 
 

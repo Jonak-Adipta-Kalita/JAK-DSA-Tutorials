@@ -1,4 +1,4 @@
-const count_odd = (a: number[]): number => {
+const countOdd = (a: number[]): number => {
 	let count = 0;
 
 	for (const num of a) {
@@ -12,6 +12,6 @@ const count_odd = (a: number[]): number => {
 
 const a: number[] = [1, 2, 2, 3, 3, 3];
 
-console.log(count_odd(a));
+console.log(countOdd(a));
 
 export {};

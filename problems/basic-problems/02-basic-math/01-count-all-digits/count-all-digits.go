@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func count_all_digits(n int) int {
+func countAllDigits(n int) int {
 	if n == 0 {
 		return 1
 	}
@@ -28,5 +28,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(count_all_digits(n))
+	fmt.Println(countAllDigits(n))
 }

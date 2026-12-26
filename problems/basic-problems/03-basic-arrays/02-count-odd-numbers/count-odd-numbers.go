@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func count_odd(a []int) int {
+func countOdd(a []int) int {
 	count := 0
 
 	for _, num := range a {
@@ -27,5 +27,5 @@ func main() {
 		fmt.Scan(&a[i])
 	}
 
-	fmt.Println(count_odd(a))
+	fmt.Println(countOdd(a))
 }

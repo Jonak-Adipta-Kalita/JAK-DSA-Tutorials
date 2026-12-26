@@ -1,4 +1,4 @@
-const count_odd_digits = (n: number): number => {
+const countOddDigits = (n: number): number => {
 	n = Math.abs(n);
 	let counter = 0;
 
@@ -14,6 +14,6 @@ const count_odd_digits = (n: number): number => {
 
 const n: number = 5;
 
-console.log(count_odd_digits(n));
+console.log(countOddDigits(n));
 
 export {};

@@ -1,10 +1,10 @@
-const reverse_string = (s: string): string => {
+const reverseString = (s: string): string => {
 	// TODO
 	return "";
 };
 
 const s: string = "hello";
 
-console.log(reverse_string(s));
+console.log(reverseString(s));
 
 export {};

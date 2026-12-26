@@ -1,7 +1,7 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-vector<int> divisors_withBruteForce(int n)
+vector<int> divisors_with_brute_force(int n)
 {
 	vector<int> divisors;
 
@@ -16,7 +16,7 @@ vector<int> divisors_withBruteForce(int n)
 	return divisors;
 }
 
-vector<int> divisors_withSqrt(int n)
+vector<int> divisors_with_sqrt(int n)
 {
 	vector<int> divisors;
 
@@ -44,13 +44,13 @@ int main()
 	cout << ">> ";
 	cin >> n;
 
-	for (int num : divisors_withBruteForce(n))
+	for (int num : divisors_with_brute_force(n))
 	{
 		cout << num << " ";
 	}
 	cout << endl;
 
-	for (int num : divisors_withSqrt(n))
+	for (int num : divisors_with_sqrt(n))
 	{
 		cout << num << " ";
 	}

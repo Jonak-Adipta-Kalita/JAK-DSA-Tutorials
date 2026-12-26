@@ -1,4 +1,4 @@
-const largest_digit = (n: number): number => {
+const largestDigit = (n: number): number => {
 	n = Math.abs(n);
 	let largest = 0;
 
@@ -12,6 +12,6 @@ const largest_digit = (n: number): number => {
 
 const n: number = 5;
 
-console.log(largest_digit(n));
+console.log(largestDigit(n));
 
 export {};

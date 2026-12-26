@@ -1,4 +1,4 @@
-const is_armstrong = (n: number): boolean => {
+const isArmstrong = (n: number): boolean => {
 	if (n < 0) {
 		return false;
 	}
@@ -17,6 +17,6 @@ const is_armstrong = (n: number): boolean => {
 
 const n: number = 5;
 
-console.log(is_armstrong(n));
+console.log(isArmstrong(n));
 
 export {};

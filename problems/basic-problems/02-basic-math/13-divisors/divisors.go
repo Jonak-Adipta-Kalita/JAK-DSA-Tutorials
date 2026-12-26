@@ -8,7 +8,7 @@ import (
 	"slices"
 )
 
-func divisors_withBruteForce(n int) []int {
+func divisorsWithBruteForce(n int) []int {
 	divisors := []int{}
 
 	for i := 1; i <= n; i++ {
@@ -20,7 +20,7 @@ func divisors_withBruteForce(n int) []int {
 	return divisors
 }
 
-func divisors_withSqrt(n int) []int {
+func divisorsWithSqrt(n int) []int {
 	divisors := []int{}
 
 	for i := 1; i <= int(math.Sqrt(float64(n))); i++ {
@@ -42,6 +42,6 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(divisors_withBruteForce(n))
-	fmt.Println(divisors_withSqrt(n))
+	fmt.Println(divisorsWithBruteForce(n))
+	fmt.Println(divisorsWithSqrt(n))
 }

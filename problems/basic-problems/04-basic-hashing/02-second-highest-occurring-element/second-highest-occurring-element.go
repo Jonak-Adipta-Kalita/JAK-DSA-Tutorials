@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func second_highest_occurring(a []int) int {
+func secondHighestOccurring(a []int) int {
 	// TODO
 	return 0
 }
@@ -20,5 +20,5 @@ func main() {
 		fmt.Scan(&a[i])
 	}
 
-	fmt.Println(second_highest_occurring(a))
+	fmt.Println(secondHighestOccurring(a))
 }

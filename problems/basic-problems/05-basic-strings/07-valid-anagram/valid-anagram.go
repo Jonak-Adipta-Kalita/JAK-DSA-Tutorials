@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func is_anagram(s, t string) bool {
+func isAnagram(s, t string) bool {
 	// TODO
 	return false
 }
@@ -14,5 +14,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&s, &t)
 
-	fmt.Println(is_anagram(s, t))
+	fmt.Println(isAnagram(s, t))
 }

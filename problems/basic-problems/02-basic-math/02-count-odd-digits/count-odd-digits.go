@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func count_odd_digits(n int) int {
+func countOddDigits(n int) int {
 	if n < 0 {
 		n = -n
 	}
@@ -26,5 +26,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(count_odd_digits(n))
+	fmt.Println(countOddDigits(n))
 }

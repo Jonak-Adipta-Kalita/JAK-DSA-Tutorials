@@ -4,12 +4,12 @@ package main
 
 import "fmt"
 
-func sum_first_n(n int) int {
+func sumFirstN(n int) int {
 	if n <= 0 {
 		return 0
 	}
 
-	return n + sum_first_n(n-1)
+	return n + sumFirstN(n-1)
 }
 
 func main() {
@@ -17,5 +17,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(sum_first_n(n))
+	fmt.Println(sumFirstN(n))
 }

@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func sum_array(a []int) int {
+func sumArray(a []int) int {
 	sum := 0
 
 	for _, v := range a {
@@ -25,5 +25,5 @@ func main() {
 		fmt.Scan(&a[i])
 	}
 
-	fmt.Println(sum_array(a))
+	fmt.Println(sumArray(a))
 }

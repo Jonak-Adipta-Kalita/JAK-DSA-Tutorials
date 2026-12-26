@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func reverse_string(s string) string {
+func reverseString(s string) string {
 	// TODO
 	return ""
 }
@@ -14,5 +14,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&s)
 
-	fmt.Println(reverse_string(s))
+	fmt.Println(reverseString(s))
 }

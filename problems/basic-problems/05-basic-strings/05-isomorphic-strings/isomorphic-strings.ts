@@ -1,4 +1,4 @@
-const is_isomorphic = (s: string, t: string): boolean => {
+const isIsomorphic = (s: string, t: string): boolean => {
 	// TODO
 	return false;
 };
@@ -6,6 +6,6 @@ const is_isomorphic = (s: string, t: string): boolean => {
 const s: string = "abcde";
 const t: string = "cdeab";
 
-console.log(is_isomorphic(s, t));
+console.log(isIsomorphic(s, t));
 
 export {};

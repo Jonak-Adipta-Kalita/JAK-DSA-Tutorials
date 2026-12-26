@@ -2,7 +2,7 @@
 #include <vector>
 using namespace std;
 
-void reverse_array_WithNewArray(vector<int> &a)
+void reverse_array_with_new_array(vector<int> &a)
 {
 	if (a.empty())
 		return;
@@ -17,7 +17,7 @@ void reverse_array_WithNewArray(vector<int> &a)
 	a = reversed;
 }
 
-void reverse_array_InPlace(vector<int> &a)
+void reverse_array_in_place(vector<int> &a)
 {
 	for (int i = 0; i < int(a.size()) / 2; i++)
 	{
@@ -42,14 +42,14 @@ int main()
 		cin >> num;
 	}
 
-	reverse_array_WithNewArray(a);
+	reverse_array_with_new_array(a);
 	for (int num : a)
 	{
 		cout << num << " ";
 	}
 	cout << endl;
 
-	reverse_array_InPlace(a);
+	reverse_array_in_place(a);
 	for (int num : a)
 	{
 		cout << num << " ";

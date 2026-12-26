@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func is_rotation(s, t string) bool {
+func isRotation(s, t string) bool {
 	// TODO
 	return false
 }
@@ -14,5 +14,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&s, &t)
 
-	fmt.Println(is_rotation(s, t))
+	fmt.Println(isRotation(s, t))
 }

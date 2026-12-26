@@ -1,4 +1,4 @@
-const is_prime = (n: number): boolean => {
+const isPrime = (n: number): boolean => {
 	if (n < 2) return false;
 
 	for (let i = 2; i <= n / i; i++) {
@@ -10,6 +10,6 @@ const is_prime = (n: number): boolean => {
 
 const n: number = 5;
 
-console.log(is_prime(n));
+console.log(isPrime(n));
 
 export {};

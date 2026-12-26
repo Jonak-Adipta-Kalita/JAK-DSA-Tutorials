@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func largest_digit(n int) int {
+func largestDigit(n int) int {
 	if n < 0 {
 		n = -n
 	}
@@ -24,5 +24,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(largest_digit(n))
+	fmt.Println(largestDigit(n))
 }

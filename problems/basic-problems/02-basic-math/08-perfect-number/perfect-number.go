@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func is_perfect(n int) bool {
+func isPerfect(n int) bool {
 	if n < 2 {
 		return false
 	}
@@ -29,5 +29,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(is_perfect(n))
+	fmt.Println(isPerfect(n))
 }

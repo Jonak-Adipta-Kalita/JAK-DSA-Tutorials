@@ -5,22 +5,22 @@ def count_primes(n):
     if (n < 2):
         return []
 
-    isPrimeMarked = [True] * (n + 1)
-    isPrimeMarked[0] = False
-    isPrimeMarked[1] = False
+    is_prime_marked = [True] * (n + 1)
+    is_prime_marked[0] = False
+    is_prime_marked[1] = False
 
     for i in range(2, n + 1):
-        if not isPrimeMarked[i]:
+        if not is_prime_marked[i]:
             continue
 
         for j in range(i, n//i + 1):
             multiple = i * j
-            isPrimeMarked[multiple] = False
+            is_prime_marked[multiple] = False
 
     primes = []
 
     for i in range(2, n+1):
-        if isPrimeMarked[i]:
+        if is_prime_marked[i]:
             primes.append(i)
 
     return primes

@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func is_isomorphic(s, t string) bool {
+func isIsomorphic(s, t string) bool {
 	// TODO
 	return false
 }
@@ -14,5 +14,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&s, &t)
 
-	fmt.Println(is_isomorphic(s, t))
+	fmt.Println(isIsomorphic(s, t))
 }

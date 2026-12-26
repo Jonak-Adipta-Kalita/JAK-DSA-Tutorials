@@ -1,4 +1,4 @@
-const is_palindrome = (s: string): boolean => {
+const isPalindromeWord = (s: string): boolean => {
 	let left = 0;
 	let right = s.length - 1;
 
@@ -12,8 +12,29 @@ const is_palindrome = (s: string): boolean => {
 	return true;
 };
 
-const s: string = "hello";
+class LinePalindrome {
+	// Only ASCII letters and digits count, and case is ignored
 
-console.log(is_palindrome(s));
+	private isAlphaNumeric(ch: string): boolean {
+		return /^[a-zA-Z0-9]$/.test(ch);
+	}
+
+	isPalindrome(s: string): boolean {
+		const cleaned = [...s]
+			.filter((ch) => this.isAlphaNumeric(ch))
+			.join("")
+			.toLowerCase();
+
+		const reversedString = [...cleaned].reverse().join("");
+
+		return cleaned === reversedString;
+	}
+}
+
+const word: string = "hello";
+const sentence: string = "A man, a plan, a canal: Panama";
+
+console.log(isPalindromeWord(word));
+console.log(new LinePalindrome().isPalindrome(sentence));
 
 export {};

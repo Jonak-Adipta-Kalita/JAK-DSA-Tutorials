@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func is_prime(n int) bool {
+func isPrime(n int) bool {
 	if n < 2 {
 		return false
 	}
@@ -23,5 +23,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(is_prime(n))
+	fmt.Println(isPrime(n))
 }

@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func reverse_number(n int) int {
+func reverseNumber(n int) int {
 	// Go's / and % keep the sign, so negatives work as they are
 	revNum := 0
 
@@ -21,5 +21,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&n)
 
-	fmt.Println(reverse_number(n))
+	fmt.Println(reverseNumber(n))
 }

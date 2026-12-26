@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func check_palindrome(chars []rune, left, right int) bool {
+func checkPalindrome(chars []rune, left, right int) bool {
 	if left >= right {
 		return true
 	}
@@ -13,12 +13,12 @@ func check_palindrome(chars []rune, left, right int) bool {
 		return false
 	}
 
-	return check_palindrome(chars, left+1, right-1)
+	return checkPalindrome(chars, left+1, right-1)
 }
 
-func is_palindrome(s string) bool {
+func isPalindrome(s string) bool {
 	chars := []rune(s)
-	return check_palindrome(chars, 0, len(chars)-1)
+	return checkPalindrome(chars, 0, len(chars)-1)
 }
 
 func main() {
@@ -26,5 +26,5 @@ func main() {
 	fmt.Print(">> ")
 	fmt.Scan(&s)
 
-	fmt.Println(is_palindrome(s))
+	fmt.Println(isPalindrome(s))
 }

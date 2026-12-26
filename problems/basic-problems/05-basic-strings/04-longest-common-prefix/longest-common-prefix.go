@@ -4,7 +4,7 @@ package main
 
 import "fmt"
 
-func longest_common_prefix(words []string) string {
+func longestCommonPrefix(words []string) string {
 	// TODO
 	return ""
 }
@@ -20,5 +20,5 @@ func main() {
 		fmt.Scan(&words[i])
 	}
 
-	fmt.Println(longest_common_prefix(words))
+	fmt.Println(longestCommonPrefix(words))
 }

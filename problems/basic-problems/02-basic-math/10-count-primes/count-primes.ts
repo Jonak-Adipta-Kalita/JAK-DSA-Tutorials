@@ -1,6 +1,6 @@
 // I am only gonna implement the Sieve of Eratosthenes, no reason in implementing the divisor b.s. ;-;
 
-const count_primes = (n: number): number[] => {
+const countPrimes = (n: number): number[] => {
 	if (n < 2) return [];
 
 	const isPrimeMarked: boolean[] = new Array(n + 1).fill(true)
@@ -28,6 +28,6 @@ const count_primes = (n: number): number[] => {
 
 const n: number = 55;
 
-console.log(count_primes(n));
+console.log(countPrimes(n));
 
 export { };
