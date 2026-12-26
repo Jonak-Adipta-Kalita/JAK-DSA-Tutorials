@@ -2,10 +2,31 @@
 #include <vector>
 using namespace std;
 
-vector<int> reverse_array(vector<int> &a)
+void reverse_array_WithNewArray(vector<int> &a)
 {
-	// TODO
-	return {};
+	if (a.empty())
+		return;
+
+	vector<int> reversed;
+
+	for (int i = a.size() - 1; i >= 0; i--)
+	{
+		reversed.emplace_back(a[i]);
+	}
+
+	a = reversed;
+}
+
+void reverse_array_InPlace(vector<int> &a)
+{
+	for (int i = 0; i < int(a.size()) / 2; i++)
+	{
+		int j = a.size() - 1 - i;
+
+		swap(a[i], a[j]);
+	}
+
+	// Or: Do a while loop, with i = 0 and j = end, increment i and decrement j; till i < j
 }
 
 int main()
@@ -21,7 +42,15 @@ int main()
 		cin >> num;
 	}
 
-	for (int num : reverse_array(a))
+	reverse_array_WithNewArray(a);
+	for (int num : a)
+	{
+		cout << num << " ";
+	}
+	cout << endl;
+
+	reverse_array_InPlace(a);
+	for (int num : a)
 	{
 		cout << num << " ";
 	}
