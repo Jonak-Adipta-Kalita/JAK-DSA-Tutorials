@@ -1,6 +1,8 @@
 def sum_first_n(n):
-    # TODO
-    return 0
+    if n <= 0:
+        return 0
+
+    return n + sum_first_n(n - 1)
 
 
 def main():

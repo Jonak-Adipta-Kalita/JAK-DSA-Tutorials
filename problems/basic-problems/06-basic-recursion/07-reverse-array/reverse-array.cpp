@@ -2,10 +2,14 @@
 #include <vector>
 using namespace std;
 
-vector<int> reverse_array(vector<int> &a)
+void reverse_array(vector<int> &a, size_t left, size_t right)
 {
-	// TODO
-	return {};
+	if (left >= right)
+		return;
+
+	swap(a[left], a[right]);
+
+	reverse_array(a, left + 1, right - 1);
 }
 
 int main()
@@ -21,7 +25,10 @@ int main()
 		cin >> num;
 	}
 
-	for (int num : reverse_array(a))
+	if (n > 0)
+		reverse_array(a, 0, n - 1);
+
+	for (int num : a)
 	{
 		cout << num << " ";
 	}

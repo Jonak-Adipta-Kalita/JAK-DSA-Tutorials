@@ -1,17 +1,20 @@
 #include <iostream>
 using namespace std;
 
-int sum_of_digits(int n)
+long long sum_of_digits(long long n)
 {
-	// TODO
-	return 0;
+	if (n == 0)
+		return 0;
+
+	return (n % 10) + sum_of_digits(n / 10);
 }
 
 int main()
 {
-	int n;
+	long long n;
 	cout << ">> ";
 	cin >> n;
+	n = llabs(n);
 
 	cout << sum_of_digits(n) << endl;
 

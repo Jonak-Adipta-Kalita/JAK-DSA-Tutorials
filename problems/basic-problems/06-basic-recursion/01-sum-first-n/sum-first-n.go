@@ -5,8 +5,11 @@ package main
 import "fmt"
 
 func sum_first_n(n int) int {
-	// TODO
-	return 0
+	if n <= 0 {
+		return 0
+	}
+
+	return n + sum_first_n(n-1)
 }
 
 func main() {

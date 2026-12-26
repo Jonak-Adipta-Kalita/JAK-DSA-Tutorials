@@ -2,10 +2,13 @@
 #include <vector>
 using namespace std;
 
-int sum_array(vector<int> &a)
+int sum_array(vector<int> &a, int lastIndex)
 {
-	// TODO
-	return 0;
+	if (lastIndex < 0)
+		return 0;
+
+	return a[lastIndex] +
+		   sum_array(a, lastIndex - 1);
 }
 
 int main()
@@ -21,7 +24,7 @@ int main()
 		cin >> num;
 	}
 
-	cout << sum_array(a) << endl;
+	cout << sum_array(a, a.size() - 1) << endl;
 
 	return 0;
 }

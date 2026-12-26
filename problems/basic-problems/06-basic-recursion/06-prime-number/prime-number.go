@@ -4,9 +4,20 @@ package main
 
 import "fmt"
 
+func check_prime(n, x int) bool {
+	if x*x > n {
+		return true
+	}
+
+	if n%x == 0 {
+		return false
+	}
+
+	return check_prime(n, x+1)
+}
+
 func is_prime(n int) bool {
-	// TODO
-	return false
+	return n > 1 && check_prime(n, 2)
 }
 
 func main() {

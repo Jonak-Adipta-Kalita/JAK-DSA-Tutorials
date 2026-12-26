@@ -1,10 +1,20 @@
 #include <iostream>
+#include <math.h>
 using namespace std;
 
-bool is_prime(int n)
+bool is_prime(int n, int x)
 {
-	// TODO
-	return false;
+	if (x > sqrt(n))
+	{
+		return true;
+	}
+
+	if (n % x == 0)
+	{
+		return false;
+	}
+
+	return is_prime(n, x + 1);
 }
 
 int main()
@@ -13,7 +23,15 @@ int main()
 	cout << ">> ";
 	cin >> n;
 
-	cout << boolalpha << is_prime(n) << endl;
+	if (n <= 1)
+	{
+		cout << boolalpha << false << endl;
+	}
+	else
+	{
+
+		cout << boolalpha << is_prime(n, 2) << endl;
+	}
 
 	return 0;
 }

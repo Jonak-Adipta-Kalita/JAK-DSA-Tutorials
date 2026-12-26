@@ -2,10 +2,14 @@
 #include <string>
 using namespace std;
 
-string reverse_string(string s)
+void reverse_string(string &s, size_t left, size_t right)
 {
-	// TODO
-	return "";
+	if (left >= right)
+		return;
+
+	swap(s[left], s[right]);
+
+	reverse_string(s, left + 1, right - 1);
 }
 
 int main()
@@ -14,7 +18,8 @@ int main()
 	cout << ">> ";
 	cin >> s;
 
-	cout << reverse_string(s) << endl;
+	reverse_string(s, 0, s.size() - 1);
+	cout << s;
 
 	return 0;
 }

@@ -3,17 +3,19 @@ using namespace std;
 
 long long sum_first_n(int n)
 {
-	// TODO
-	return 0;
+  if (n <= 0)
+    return 0;
+
+  return n + sum_first_n(n - 1);
 }
 
 int main()
 {
-	int n;
-	cout << ">> ";
-	cin >> n;
+  int n;
+  cout << ">> ";
+  cin >> n;
 
-	cout << sum_first_n(n) << endl;
+  cout << sum_first_n(n) << endl;
 
-	return 0;
+  return 0;
 }

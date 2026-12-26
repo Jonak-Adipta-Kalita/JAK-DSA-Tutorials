@@ -4,8 +4,19 @@ using namespace std;
 
 bool is_palindrome(string s)
 {
-	// TODO
-	return false;
+	int left = 0;
+	int right = s.size() - 1;
+
+	while (left < right)
+	{
+		if (s[left] != s[right])
+			return false;
+
+		left++;
+		right--;
+	}
+
+	return true;
 }
 
 int main()

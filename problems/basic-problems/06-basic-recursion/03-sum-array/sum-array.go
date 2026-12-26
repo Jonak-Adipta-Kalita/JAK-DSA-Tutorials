@@ -5,8 +5,12 @@ package main
 import "fmt"
 
 func sum_array(a []int) int {
-	// TODO
-	return 0
+	if len(a) == 0 {
+		return 0
+	}
+
+	last := len(a) - 1
+	return a[last] + sum_array(a[:last])
 }
 
 func main() {
