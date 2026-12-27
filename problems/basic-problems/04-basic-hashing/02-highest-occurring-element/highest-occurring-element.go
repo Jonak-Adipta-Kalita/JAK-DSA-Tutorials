@@ -5,8 +5,22 @@ package main
 import "fmt"
 
 func highestOccurring(a []int) int {
-	// TODO
-	return 0
+	frequency := map[int]int{}
+
+	for _, val := range a {
+		frequency[val]++
+	}
+
+	highestKey := 0
+	highestVal := 0
+	for key, val := range frequency {
+		if val > highestVal {
+			highestKey = key
+			highestVal = val
+		}
+	}
+
+	return highestKey
 }
 
 func main() {

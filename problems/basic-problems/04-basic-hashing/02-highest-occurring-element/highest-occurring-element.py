@@ -1,6 +1,17 @@
 def highest_occurring(a):
-    # TODO
-    return 0
+    frequencies = {}
+
+    for i in a:
+        frequencies[i] = frequencies.get(i, 0) + 1
+
+    highestKey = 0
+    highestVal = 0
+    for key, val in frequencies.items():
+        if val > highestVal:
+            highestVal = val
+            highestKey = key
+
+    return highestKey
 
 
 def main():

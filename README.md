@@ -2,9 +2,13 @@
 
 time to... do this ;-; i wonder if harshit remembers ;-;
 
-markdown (obsidian) for notes & pseudocode and, the languages to implement: C++, Python, Go, TypeScript
+markdown (obsidian) for notes & pseudocode
 
-other languages to do later: Java, C#, Rust
+the languages to implement: C++, Python, Go, TypeScript
+
+other languages to do later: Java, C#, Rust (this is a great way to learn a language)
+
+and C? nah ;-; lets not do that ehe
 
 ## Resources
 

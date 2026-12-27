@@ -8,7 +8,25 @@ int highest_occurring(vector<int> &a)
 
 	sort(a.begin(), a.end());
 
-	// TODO
+	unordered_map<int, int> frequency;
+
+	for (auto it : a)
+	{
+		frequency[it]++;
+	}
+
+	int highestKey = 0;
+	int highestVal = 0;
+	for (auto it : frequency)
+	{
+		if (it.second > highestVal)
+		{
+			highestKey = it.first;
+			highestVal = it.second;
+		}
+	}
+
+	return highestKey;
 }
 
 int main()

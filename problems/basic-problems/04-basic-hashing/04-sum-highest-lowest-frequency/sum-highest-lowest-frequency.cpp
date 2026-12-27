@@ -1,11 +1,31 @@
-#include <iostream>
-#include <vector>
+#include <bits/stdc++.h>
 using namespace std;
 
 int sum_highest_lowest_frequency(vector<int> &a)
 {
-	// TODO
-	return 0;
+	if (a.empty())
+		return -1;
+
+	int n = a.size();
+	int maxFreq = 0;
+	int minFreq = n;
+
+	unordered_map<int, int> frequencies;
+
+	for (int num : a)
+	{
+		frequencies[num]++;
+	}
+
+	for (auto it : frequencies)
+	{
+		int freq = it.second;
+
+		maxFreq = max(maxFreq, freq);
+		minFreq = min(minFreq, freq);
+	}
+
+	return maxFreq = minFreq;
 }
 
 int main()
