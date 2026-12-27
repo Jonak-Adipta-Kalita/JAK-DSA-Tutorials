@@ -1,11 +1,14 @@
-#include <iostream>
-#include <vector>
+#include <bits/stdc++.h>
 using namespace std;
 
 int highest_occurring(vector<int> &a)
 {
+	if (a.empty())
+		return -1;
+
+	sort(a.begin(), a.end());
+
 	// TODO
-	return 0;
 }
 
 int main()
