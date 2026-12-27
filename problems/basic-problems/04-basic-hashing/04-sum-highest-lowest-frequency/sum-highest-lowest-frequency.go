@@ -5,8 +5,23 @@ package main
 import "fmt"
 
 func sumHighestLowestFrequency(a []int) int {
-	// TODO
-	return 0
+	if len(a) == 0 {
+		return -1
+	}
+
+	frequencies := map[int]int{}
+
+	for _, num := range a {
+		frequencies[num]++
+	}
+
+	maxFreq, minFreq := 0, len(a)
+	for _, freq := range frequencies {
+		maxFreq = max(maxFreq, freq)
+		minFreq = min(minFreq, freq)
+	}
+
+	return maxFreq + minFreq
 }
 
 func main() {

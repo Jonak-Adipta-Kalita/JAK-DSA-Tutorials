@@ -1,6 +1,13 @@
 def sum_highest_lowest_frequency(a):
-    # TODO
-    return 0
+    if not a:
+        return -1
+
+    frequencies = {}
+
+    for i in a:
+        frequencies[i] = frequencies.get(i, 0) + 1
+
+    return max(frequencies.values()) + min(frequencies.values())
 
 
 def main():
