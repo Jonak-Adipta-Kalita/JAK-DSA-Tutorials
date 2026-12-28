@@ -12,7 +12,7 @@ bool is_rotation_bruteforce(string s, string t)
 	if (s.empty() && t.empty())
 		return true;
 
-	for (int i = 0; i < s.length() - 1; i++)
+	for (int i = 0; i < s.length(); i++)
 	{
 		string rotated = s.substr(i) + s.substr(0, i);
 

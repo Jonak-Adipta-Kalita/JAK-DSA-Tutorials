@@ -43,6 +43,17 @@ function gcd(a, b):
 - If $a < b$, the first step just *swaps* them
 - **Time**: $O(\log(\min(a, b)))$
 
+- **Variant** (used in my solutions): reduce whichever is *larger*, stop when one becomes 0
+```
+function gcd(a, b):
+    a = abs(a), b = abs(b)
+    while a > 0 and b > 0:
+        if a > b: a = a % b
+        else: b = b % a
+    if a == 0: return b
+    return a
+```
+
 ### Why Euclid Works
 $$
 \begin{gathered}
@@ -58,7 +69,8 @@ $$\boxed{\gcd(a,b) \times \text{lcm}(a,b) = a \times b}$$
 
 ```
 function lcm(a, b):
-    return (a / gcd(a, b)) * b
+    if a == 0 or b == 0: return 0
+    return (abs(a) / gcd(a, b)) * abs(b)
 ```
 - **\*** *Divide first*, then multiply -> `a * b` can overflow
 - $\text{lcm}(12, 18) = (12 / 6) \times 18 = 36$

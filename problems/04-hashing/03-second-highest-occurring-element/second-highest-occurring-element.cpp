@@ -15,21 +15,27 @@ int second_highest_occurring(vector<int> &a)
 		frequency[it]++;
 	}
 
-	int highestKey = 0;
 	int highestVal = 0;
-	int prevHighestKey;
-
 	for (auto it : frequency)
 	{
-		if (it.second > highestVal)
+		highestVal = max(highestVal, it.second);
+	}
+
+	int secondKey = -1;
+	int secondVal = 0;
+	for (auto it : frequency)
+	{
+		if (it.second == highestVal)
+			continue;
+
+		if (it.second > secondVal || (it.second == secondVal && it.first < secondKey))
 		{
-			prevHighestKey = highestKey;
-			highestKey = it.first;
-			highestVal = it.second;
+			secondKey = it.first;
+			secondVal = it.second;
 		}
 	}
 
-	return prevHighestKey;
+	return secondKey;
 }
 
 int main()

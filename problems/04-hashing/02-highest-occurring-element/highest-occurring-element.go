@@ -14,7 +14,7 @@ func highestOccurring(a []int) int {
 	highestKey := 0
 	highestVal := 0
 	for key, val := range frequency {
-		if val > highestVal {
+		if val > highestVal || (val == highestVal && key < highestKey) {
 			highestKey = key
 			highestVal = val
 		}

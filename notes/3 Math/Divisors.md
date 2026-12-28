@@ -73,8 +73,28 @@ function divisors(N):
     return small + reverse(large)
 ```
 
+## Perfect Number
+- *Sum of divisors **excluding itself** equals N* -> $6 = 1+2+3$, $28 = 1+2+4+7+14$
+```
+function isPerfect(N):
+    if N < 2: return false
+    total = 1
+    i = 2
+    while i <= floor(N / i):
+        if N % i == 0:
+            total = total + i
+            if i != N / i: total = total + N / i
+        i = i + 1
+    return total == N
+```
+
 ## Compare
 | $N$       | Brute Force                | Square Root  |
 | --------- | -------------------------- | ------------ |
 | $10^6$    | $10^6$ steps               | $10^3$ steps |
 | $10^{12}$ | $10^{12}$ steps (too slow) | $10^6$ steps |
+
+
+## Related
+- [[Prime Number Check]]
+- [[GCD & LCM]]

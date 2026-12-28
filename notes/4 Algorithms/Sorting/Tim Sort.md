@@ -19,9 +19,9 @@ function tim_sort(list):
 
         if run_end - i < minrun:
             run_end = min(i + minrun, length(list))
-            insertion_sort(list[i to run_end])
+            insertion_sort(list[i -> run_end])
 
-        push list[i to run_end] to runs
+        push list[i -> run_end] to runs
         merge runs until the stack rules hold
         i = run_end
 
@@ -85,3 +85,9 @@ function compute_minrun(n):
 - Stable
 - Adaptive: the more sorted the input, the faster it gets (unlike Merge Sort, which always does the same work)
 - Used in the real world: Python's `sort()` / `sorted()`, Java's `Arrays.sort()` for objects
+
+
+## Simplified Version (in my solutions)
+- My code is a **simplified** version: fixed run size, Insertion Sort each run, then merge in pairs
+- It does not detect natural runs or gallop
+- CPython 3.11+ merges with the *Powersort* policy instead of the stack rules

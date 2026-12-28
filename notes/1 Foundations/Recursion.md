@@ -129,3 +129,19 @@ function f(n):
 | Stops by | Base Case | condition / `break` |
 | Extra Memory | Stack Frames | usually $O(1)$ |
 | Suits | nested or branching structure | straight repetition |
+
+
+## Recursion Problems
+| Problem | Base Case | Step | Type |
+|---|---|---|---|
+| Sum of first n | `n <= 0` -> 0 | `n + f(n-1)` | Functional |
+| [[Factorial & Fibonacci\|Factorial]] | `n <= 1` -> 1 | `n * f(n-1)` | Functional |
+| [[Arrays\|Sum of Array]] | `i < 0` -> 0 | `a[i] + f(i-1)` | Functional |
+| [[Arrays\|Reverse Array]] / [[Strings\|String]] | `l >= r` | swap, `f(l+1, r-1)` | Parameterized |
+| [[Palindrome Check\|Palindrome]] | `l >= r` -> true | mismatch -> false, else `f(l+1, r-1)` | Parameterized |
+| [[Prime Number Check\|Prime]] | `x*x > n` -> true | divisible -> false, else `f(x+1)` | Parameterized |
+| [[Digits & Bases\|Sum of Digits]] | `n == 0` -> 0 | `n % 10 + f(floor(n/10))` | Functional |
+| [[Factorial & Fibonacci\|Fibonacci]] | `n <= 1` -> n | `f(n-1) + f(n-2)` | Tree |
+
+- **\*** Sum of Digits needs $n \geq 0$, take `abs(n)` first
+- **\*** Recursive Prime goes about $\sqrt{n}$ calls deep

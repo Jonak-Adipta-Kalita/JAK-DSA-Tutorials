@@ -72,3 +72,27 @@ function toDecimal(digitList, b):      // most significant first
 - **Negative Numbers**: Languages differ
     - C++ -> `-13 % 10 = -3`, `-13 / 10 = -1` (rounds *towards 0*)
     - Python -> `-13 % 10 = 7`, `-13 // 10 = -2` (rounds *down*)
+
+
+## Digit Problems
+- **One Template** for all of them
+```
+n = abs(n)
+while n > 0:
+    d = n % 10
+    use(d)
+    n = floor(n / 10)
+```
+
+| Problem | Start | `use(d)` |
+|---|---|---|
+| Count Digits | `count = 0` | `count + 1` (**\*** `n == 0` -> 1) |
+| Count Odd Digits | `count = 0` | `if d % 2 != 0: count + 1` |
+| Largest Digit | `best = 0` | `best = max(best, d)` |
+| Sum of Digits | `sum = 0` | `sum + d` |
+| Reverse Number | `rev = 0` | `rev = rev * 10 + d`, restore the sign at the end |
+| Palindrome Number | `rev = 0` | reverse, compare with original (negative -> false), see [[Palindrome Check]] |
+| Armstrong | `total = 0` | `total + d^k`, where $k$ = digit count |
+
+- **Armstrong**: $153 = 1^3 + 5^3 + 3^3$
+    - Count $k$ *before* the loop, and keep a copy of $n$ to compare

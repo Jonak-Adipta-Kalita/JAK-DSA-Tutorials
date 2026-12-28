@@ -19,7 +19,7 @@ int highest_occurring(vector<int> &a)
 	int highestVal = 0;
 	for (auto it : frequency)
 	{
-		if (it.second > highestVal)
+		if (it.second > highestVal || (it.second == highestVal && it.first < highestKey))
 		{
 			highestKey = it.first;
 			highestVal = it.second;

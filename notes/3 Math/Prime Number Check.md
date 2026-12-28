@@ -97,3 +97,8 @@ function countPrimes(N):
 | Brute Force | $O(N^2)$           | $O(1)$ |
 | Square Root | $O(N\sqrt{N})$     | $O(1)$ |
 | Sieve       | $O(N \log \log N)$ | $O(N)$ |
+
+
+## Related
+- [[Divisors]]
+- [[Recursion]] (recursive prime check)

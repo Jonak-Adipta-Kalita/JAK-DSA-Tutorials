@@ -8,9 +8,9 @@
 ## Pseudocode
 ```
 function selection_sort(list):
-    for i = 0 to length(list) - 1:
+    for i = 0 to length(list) - 2:
         min_index = i
-        for j = i + 1 to length(list):
+        for j = i + 1 to length(list) - 1:
             if list[j] < list[min_index]:
                 min_index = j
         swap list[i] and list[min_index]

@@ -7,7 +7,7 @@ def highest_occurring(a):
     highestKey = 0
     highestVal = 0
     for key, val in frequencies.items():
-        if val > highestVal:
+        if val > highestVal or (val == highestVal and key < highestKey):
             highestVal = val
             highestKey = key
 

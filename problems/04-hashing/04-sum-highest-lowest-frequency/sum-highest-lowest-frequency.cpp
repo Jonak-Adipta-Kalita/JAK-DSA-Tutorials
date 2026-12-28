@@ -25,7 +25,7 @@ int sum_highest_lowest_frequency(vector<int> &a)
 		minFreq = min(minFreq, freq);
 	}
 
-	return maxFreq = minFreq;
+	return maxFreq + minFreq;
 }
 
 int main()

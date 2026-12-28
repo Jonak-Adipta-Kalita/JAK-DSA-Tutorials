@@ -13,8 +13,8 @@ function merge_sort(list):
         return list
 
     mid = length(list) / 2
-    left = merge_sort(list[0 to mid])
-    right = merge_sort(list[mid to end])
+    left = merge_sort(list[0 -> mid])
+    right = merge_sort(list[mid -> end])
 
     return merge(left, right)
 

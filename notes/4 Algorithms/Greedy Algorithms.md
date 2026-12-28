@@ -1,3 +1,4 @@
+# Greedy Algorithms
 - It builds a solution step by step
 - At each step, it picks whichever option looks best *right now*, without reconsidering earlier choices or looking ahead
 - It never backtracks

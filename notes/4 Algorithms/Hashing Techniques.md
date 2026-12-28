@@ -96,3 +96,32 @@ function count(q):
 | Characters | Array (26 / 256) |
 | Large or negative numbers, strings | Unordered Map |
 | Need Keys sorted | Ordered Map |
+
+
+## Frequency Problems
+- **Step 1** is always the same: `for x in a: freq[x] = freq[x] + 1`
+- **Step 2**: walk over `freq`
+
+### Highest Occurring Element
+```
+best = none, bestCount = 0
+for (key, c) in freq:
+    if c > bestCount or (c == bestCount and key < best):
+        best = key, bestCount = c
+```
+
+### Second Highest Occurring
+- Two passes is the easy way to get it right
+```
+top = largest count in freq
+second = largest count that is < top      // none -> return -1
+return smallest key whose count == second
+```
+
+### Highest + Lowest Frequency
+```
+return max(freq.values) + min(freq.values)
+```
+
+- **\*** Map order is *not* sorted, so always decide what happens on a **tie**
+- All are $O(n)$ average

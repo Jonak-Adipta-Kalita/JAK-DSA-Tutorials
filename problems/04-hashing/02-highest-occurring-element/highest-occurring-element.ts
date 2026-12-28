@@ -9,7 +9,7 @@ const highestOccurring = (a: number[]): number => {
     let highestVal = 0;
 
     for (const [key, val] of frequencies) {
-        if (val > highestVal) {
+        if (val > highestVal || (val === highestVal && key < highestKey)) {
             highestKey = key;
             highestVal = val;
         }
