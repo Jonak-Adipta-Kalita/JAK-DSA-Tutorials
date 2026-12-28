@@ -52,6 +52,5 @@ return true
 - Check lengths first
 
 ## Sort Characters by Frequency
-- *Not solved yet in my problems*
 - Count with a map -> order by count (high first) -> write each char `count` times
 - **Faster**: Buckets, where index = frequency, read from high to low -> $O(n)$

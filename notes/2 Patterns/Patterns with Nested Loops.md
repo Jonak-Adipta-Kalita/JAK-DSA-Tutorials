@@ -29,6 +29,3 @@ for i = 0 -> n {
 
 ## Language Syntax
 - See [[Loops Across Languages]]
-
-## Related
-- [[Pattern Catalogue]]

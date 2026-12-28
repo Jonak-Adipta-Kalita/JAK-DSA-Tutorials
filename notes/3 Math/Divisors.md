@@ -93,8 +93,3 @@ function isPerfect(N):
 | --------- | -------------------------- | ------------ |
 | $10^6$    | $10^6$ steps               | $10^3$ steps |
 | $10^{12}$ | $10^{12}$ steps (too slow) | $10^6$ steps |
-
-
-## Related
-- [[Prime Number Check]]
-- [[GCD & LCM]]
