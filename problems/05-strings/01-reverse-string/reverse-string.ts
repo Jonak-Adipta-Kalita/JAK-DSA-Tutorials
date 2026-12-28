@@ -1,6 +1,12 @@
 const reverseString = (s: string): string => {
-	// TODO
-	return "";
+    const chars = [...s];
+
+    let left = 0;
+    let right = s.length - 1;
+
+    [chars[left], chars[right]] = [chars[right], chars[left]];
+
+    return chars.join("");
 };
 
 const s: string = "hello";

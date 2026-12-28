@@ -1,15 +1,21 @@
 def is_palindrome_word(s):
-    # TODO
+    left, right = 0, len(s) - 1
 
-    return False
+    while left < right:
+        if s[left] != s[right]:
+            return False
+
+        left += 1
+        right -= 1
+
+    return True
 
 
-class LinePalindrome:
+def is_palindrome_line(s: str):
     # Only ASCII letters and digits count, and case is ignored
+    cleaned = "".join([ch.lower() for ch in s if ch.isalnum()])
 
-    def is_palindrome(self, s):
-        # TODO
-        return False
+    return cleaned == cleaned[::-1]
 
 
 def main():
@@ -19,7 +25,7 @@ def main():
 
     s = input("Full Sentence >> ")
 
-    print(LinePalindrome().is_palindrome(s))
+    print(is_palindrome_line(s))
 
 
 if __name__ == "__main__":

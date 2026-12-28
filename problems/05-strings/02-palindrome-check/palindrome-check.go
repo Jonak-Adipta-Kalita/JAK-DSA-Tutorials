@@ -6,20 +6,50 @@ import (
 	"bufio"
 	"fmt"
 	"os"
+	"slices"
 	"strings"
 )
 
 func isPalindromeWord(s string) bool {
-	// TODO
-	return false
+	left := 0
+	right := len(s) - 1
+
+	for left < right {
+		if s[left] != s[right] {
+			return false
+		}
+
+		left++
+		right--
+	}
+
+	return true
 }
 
 // Only ASCII letters and digits count, and case is ignored
 type linePalindrome struct{}
 
+func (p linePalindrome) _isAlphanumeric(ch rune) bool {
+	return (ch >= 'a' && ch <= 'z') ||
+		(ch >= 'A' && ch <= 'Z') ||
+		(ch >= '0' && ch <= '9')
+}
+
 func (p linePalindrome) isPalindrome(s string) bool {
-	// TODO
-	return false
+	cleaned := []rune{}
+
+	for _, ch := range s {
+		if p._isAlphanumeric(ch) {
+			cleaned = append(cleaned, ch)
+		}
+	}
+
+	cleaned = []rune(strings.ToLower(string(cleaned)))
+	reversed := slices.Clone(cleaned)
+
+	slices.Reverse(reversed)
+
+	return slices.Equal(reversed, cleaned)
 }
 
 func main() {

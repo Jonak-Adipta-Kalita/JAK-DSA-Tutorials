@@ -5,8 +5,18 @@ package main
 import "fmt"
 
 func reverseString(s string) string {
-	// TODO
-	return ""
+	r := []rune(s)
+
+	left := 0
+	right := len(s) - 1
+
+	for left < right {
+		r[left], r[right] = r[right], r[left]
+		left++
+		right--
+	}
+
+	return string(r)
 }
 
 func main() {
