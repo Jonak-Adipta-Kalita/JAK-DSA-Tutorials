@@ -15,7 +15,7 @@ string largest_odd_number(string s)
 
 	for (; i <= j; i++)
 	{
-		if (int(s[i] != '0'))
+		if (s[i] != '0')
 			break;
 	}
 
