@@ -2,10 +2,22 @@
 #include <string>
 using namespace std;
 
-string sort_by_frequency(string s)
+string sort_by_frequency_bruteforce(string s)
 {
-	// TODO
-	return "";
+	if (s.length() == 0)
+		return "";
+}
+
+string sort_by_frequency_better(string s)
+{
+	if (s.length() == 0)
+		return "";
+}
+
+string sort_by_frequency_optimal(string s)
+{
+	if (s.length() == 0)
+		return "";
 }
 
 int main()
@@ -14,7 +26,9 @@ int main()
 	cout << ">> ";
 	cin >> s;
 
-	cout << sort_by_frequency(s) << endl;
+	cout << sort_by_frequency_bruteforce(s) << endl;
+	cout << sort_by_frequency_better(s) << endl;
+	cout << sort_by_frequency_optimal(s) << endl;
 
 	return 0;
 }
