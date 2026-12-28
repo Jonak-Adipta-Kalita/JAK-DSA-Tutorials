@@ -10,7 +10,7 @@ const largestOddNumber = (s: string): string => {
         if (s[i] != "0") break;
     }
 
-    return s.slice(i, j - i + 1);
+    return s.slice(i, j + 1);
 };
 
 const s: string = "123141256433288";

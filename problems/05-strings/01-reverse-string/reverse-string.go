@@ -8,7 +8,7 @@ func reverseString(s string) string {
 	r := []rune(s)
 
 	left := 0
-	right := len(s) - 1
+	right := len(r) - 1
 
 	for left < right {
 		r[left], r[right] = r[right], r[left]

@@ -9,27 +9,21 @@ func isIsomorphic(s, t string) bool {
 		return false
 	}
 
-	sToT := map[byte]byte{}
-	toToS := map[byte]byte{}
+	sToT := make(map[byte]byte)
+	tToS := make(map[byte]byte)
 
-	for i := range s {
-		source := s[i]
-		target := t[i]
+	for i := 0; i < len(s); i++ {
+		source, target := s[i], t[i]
 
-		sToTSource, ok := sToT[source]
-
-		if ok && sToT[sToTSource] != target {
+		if mapped, ok := sToT[source]; ok && mapped != target {
 			return false
 		}
-
-		toToSSource, ok := toToS[target]
-
-		if ok && toToSSource != source {
+		if mapped, ok := tToS[target]; ok && mapped != source {
 			return false
 		}
 
 		sToT[source] = target
-		toToS[target] = source
+		tToS[target] = source
 	}
 
 	return true

@@ -20,7 +20,7 @@ func largestOddNumber(s string) string {
 		}
 	}
 
-	return s[i : j-i+1]
+	return s[i : j+1]
 }
 
 func main() {

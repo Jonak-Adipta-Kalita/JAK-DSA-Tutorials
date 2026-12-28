@@ -2,9 +2,13 @@ const reverseString = (s: string): string => {
     const chars = [...s];
 
     let left = 0;
-    let right = s.length - 1;
+    let right = chars.length - 1;
 
-    [chars[left], chars[right]] = [chars[right], chars[left]];
+    while (left < right) {
+        [chars[left], chars[right]] = [chars[right], chars[left]];
+        left++;
+        right--;
+    }
 
     return chars.join("");
 };

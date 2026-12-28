@@ -13,7 +13,7 @@ def largest_odd_number(s):
 
         i += 1
 
-    return s[i : j - i + 1]
+    return s[i : j + 1]
 
 
 def main():
