@@ -1,26 +1,15 @@
 def is_palindrome_word(s):
-    left, right = 0, len(s) - 1
+    # TODO
 
-    while left < right:
-        if s[left] != s[right]:
-            return False
-
-        left += 1
-        right -= 1
-
-    return True
+    return False
 
 
 class LinePalindrome:
     # Only ASCII letters and digits count, and case is ignored
 
-    def _is_alphanumeric(self, ch):
-        return ch.isascii() and ch.isalnum()
-
     def is_palindrome(self, s):
-        cleaned = "".join(ch.lower() for ch in s if self._is_alphanumeric(ch))
-
-        return cleaned == cleaned[::-1]
+        # TODO
+        return False
 
 
 def main():
